@@ -375,3 +375,13 @@
 - **tcpdump** allows you to capture packets in real-time, display them on the terminal, and save them to a file for later analysis.
 ![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/da3a77e1-0c2e-4aa1-a9e0-cdcc917e2efd)
 
+# 41) IKE SCAN 
+- IKE Scan (Internet Key Exchange Scan) is a tool specifically designed to discover and fingerprint IKE (Internet Key Exchange) hosts (commonly used for VPN connections) and help identify potential security risks in IPsec VPN implementations. 
+- It is used to test the security of VPN servers by probing for information and potential 
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/0a70eb4a-ced7-4ebd-b6de-95e959bec80c)
+
+# 42) JOHN
+- John the Ripper, often referred to as just "John," is a widely used open-source password cracking tool. 
+- It is designed to identify weak passwords by performing various attacks, including dictionary attacks, brute-force attacks, and hybrid attacks. 
+- John supports a variety of password hash algorithms and is used for password security testing and penetration testing.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/58a80c12-646a-4abf-a39f-a6b920a5fcf1)
