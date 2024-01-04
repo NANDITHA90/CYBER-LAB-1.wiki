@@ -2,20 +2,97 @@
   
 ### Available in Kali Linux :
   - Information Gathering
+    - amass
+    - dmitry
+    - ike-scan
+    - legion(root)
+    - maltego(installer)
+    - netdiscover
+    - nmap
+    - recon-ng
+    - spiderfoot
   - Vulnerability Analysis
+    - legion(root)
+    - nikto
+    - nmap
+    - unix-privesc-check
   - Web Application Analysis
+    - burpsuit
+    - commix
+    - skipfish
+    - sqlmap
+    - webshells
+    - wpscan
   - Database Assessment
+    - SQLite database browser
+    - sqlmap
   - Password Attacks
+    - cewl
+    - crunch
+    - hashcat
+    - hydra 
+    - john
+    - medusa
+    - ncrack
+    - ophcrack
+    - wordlists
   - Wireless Attacks
+    - aircrack-ng
+    - fern wifi cracker (root)
+    - kismet
+    - pixiewps
+    - reaver
+    - wifite
   - Reverse Engineering
+    - clang
+    - clang++
+    - NASM shell
+    - radare2
   - Exploitation Tools
-  - Reporting Tools
-  - Social Engineering Tools
+    - crackmapexec
+    - metasploit framework
+    - msf payload creator
+    - searchsploit
+    - social engineering toolkit(root)
+    - sqlmap
   - Sniffing and Spoofing
+    - ettercap-graphical
+    - macchanger
+    - minicom
+    - mitmproxy
+    - netsniff-ng
+    - responder
+    - scapy
+    - tcpdump
+    - wireshark
   - Post Exploitation
+    - evil-winrm
+    - exe2hex
+    - impacket
+    - mimikatz
+    - netcat
+    - powershell empire
+    - powersploit
+    - proxychains4
+    - starkiller
+    - weevely
   - Forensics
+    - autopsy(root)
+    - binwalk
+    - bulk_extractor
+    - hashdeep
   - Reporting Tools
+    - cherrytree
+    - cutycapt
+    - faraday start
+    - maltego (installer)
+    - pipal
+    - recordmydesktop
   - Social Engineering Tools
+    - maltego (installer)
+    - msf payload creator
+    - social engineering toolkit (root)
+
 
 # 1) SOCIAL ENGINEERING TOOLKIT (SET)
 
