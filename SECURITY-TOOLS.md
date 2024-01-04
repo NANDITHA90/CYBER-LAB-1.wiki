@@ -393,7 +393,12 @@
 ![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/12e66aaf-6e89-4f5e-bf3d-e465e0656b9b)
 
 # 44) WIFITE
-- 
-WiFite is a wireless network auditing tool designed to automate various attacks against Wi-Fi networks. 
+- WiFite is a wireless network auditing tool designed to automate various attacks against Wi-Fi networks. 
 - It is specifically focused on WEP, WPA, and WPS networks. WiFite simplifies the process of capturing and cracking WEP and WPA keys by automating several steps in the process.
 ![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/b94039e5-f19c-44a8-a568-12086ef7ce01)
+
+# 45) POWERSHELL EMPIRE
+- PowerShell Empire is a post-exploitation framework that allows penetration testers to conduct powerful and flexible post-exploitation activities on Windows systems. 
+- It provides a wide range of modules and functionality to maintain control over compromised systems. 
+- PowerShell Empire is designed to be used in ethical hacking and penetration testing scenarios to assess and strengthen the security of systems.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/4b6df74b-0850-4b29-92e0-77a6adceece3)
