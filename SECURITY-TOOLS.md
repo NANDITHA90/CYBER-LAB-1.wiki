@@ -1,20 +1,20 @@
-# TOOLS :
+# SECURITY TOOLS :
   
-Information Gathering
-Vulnerability Analysis
-Web Application Analysis
-Database Assessment
-Password Attacks
-Wireless Attacks
-Reverse Engineering
-Exploitation Tools
-Reporting Tools
-Social Engineering Tools
-Sniffing and Spoofing
-Post Exploitation
-Forensics
-Reporting Tools
-Social Engineering Tools
+  - Information Gathering
+  - Vulnerability Analysis
+  - Web Application Analysis
+  - Database Assessment
+  - Password Attacks
+  - Wireless Attacks
+  - Reverse Engineering
+  - Exploitation Tools
+  - Reporting Tools
+  - Social Engineering Tools
+  - Sniffing and Spoofing
+  - Post Exploitation
+  - Forensics
+  - Reporting Tools
+  - Social Engineering Tools
 
 # 1) SOCIAL ENGINEERING TOOLKIT (SET)
 
@@ -248,12 +248,52 @@ Social Engineering Tools
 ![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/69b4c97a-7069-4081-b720-0548935818f8)
 
 # 31) NETCAT 
-- Netcat, often abbreviated as nc, is a versatile networking utility tool available on Linux and other Unix-like operating systems. 
+- **Netcat**, abbreviated as nc, is a versatile networking utility tool available on Linux and other Unix-like operating systems. 
 - It is commonly used for reading from and writing to network connections using TCP or UDP protocols.
 ![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/6dcc8f1d-7777-4109-8251-498816d1d527)
 
 # 32) BINWALK
-- Binwalk is a tool designed for analyzing, reverse engineering, and extracting firmware images. 
+- **Binwalk** is a tool designed for analyzing, reverse engineering, and extracting firmware images. 
 - It is particularly useful for identifying embedded files and executable code within binary files, such as firmware images, executables, and disk images. 
 - Binwalk helps in the extraction and analysis of data structures within these binary files.
 ![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/9d63912e-df76-4d90-98f2-293ec94790de)
+
+# 33) BULK EXTRACTOR
+- **Bulk Extractor** is a powerful and open-source digital forensics tool designed for analyzing large volumes of data to extract useful information. 
+- It is commonly used in digital forensics investigations to identify and collect artifacts such as email addresses, credit card numbers, and other potentially sensitive information. Bulk Extractor operates on disk images, files, or raw device files.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/79f1d00c-3f20-4aba-9466-64f0426c13da)
+
+# 34) HASHDEEP
+- **hashdeep** is a command-line hashing tool used to compute and compare hash values for files and directories. 
+- It supports multiple hash algorithms, making it a versatile tool for generating hash lists and verifying data integrity.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/d3bed4d5-1379-430e-9d6d-358f26fda123)
+
+# 35) PIPAL
+- **Pipal** gives us the stats and the information to help us analyse the passwords. 
+- The real work is done by you in interpreting the results.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/37489f46-014a-47d0-82df-fe5ff54200e1)
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/d9bea42c-6a15-4bf4-b0f6-c40683d01068)
+
+# 36) CHERRYTREE
+- **CherryTree** is a hierarchical note-taking application that is available for Linux, Windows, and macOS. 
+- It is designed to organize information in a tree-like structure, allowing users to create and manage notes in a hierarchical manner. 
+- **CherryTree** supports rich text formatting, images, hyperlinks, and code snippets, making it a versatile tool for various types of note-taking and documentation.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/414f2e01-70df-4abc-abf4-fbd582baa633)
+
+# 37) CUTYCAPT
+- CutyCapt is a command-line utility that allows capturing screenshots of web pages. 
+- It uses the WebKit rendering engine to render web pages and then takes a screenshot of the rendered content. 
+- This tool is commonly used for automating website screenshot captures in various scripting scenarios.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/9e236c30-673f-4cb5-8e28-ba4fedb259ef)
+
+# 38) WIRESHARK
+- Wireshark is a widely used network protocol analyzer that lets you capture and interactively browse the traffic running on a computer network. 
+- It is available for Linux, Windows, and macOS. Wireshark is a powerful tool for network troubleshooting, analysis, software and protocol development, and education.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/e0356e9b-ea1d-4582-beff-8bbece498a82)
+
+# 40) TCPDUMP
+- **tcpdump** is a powerful command-line packet analyzer for capturing and analyzing network traffic. 
+- It is available on various Unix-like operating systems, including Linux. 
+- **tcpdump** allows you to capture packets in real-time, display them on the terminal, and save them to a file for later analysis.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/da3a77e1-0c2e-4aa1-a9e0-cdcc917e2efd)
+
