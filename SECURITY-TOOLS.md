@@ -385,3 +385,15 @@
 - It is designed to identify weak passwords by performing various attacks, including dictionary attacks, brute-force attacks, and hybrid attacks. 
 - John supports a variety of password hash algorithms and is used for password security testing and penetration testing.
 ![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/58a80c12-646a-4abf-a39f-a6b920a5fcf1)
+
+# 43) HASHCAT
+- **Hashcat** is a powerful and popular open-source password cracking tool that supports various algorithms and attack modes. 
+- It is designed to crack password hashes by leveraging the parallel processing capabilities of modern GPUs (Graphics Processing Units). 
+- Hashcat is widely used for penetration testing, password security auditing, and recovering lost passwords.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/12e66aaf-6e89-4f5e-bf3d-e465e0656b9b)
+
+# 44) WIFITE
+- 
+WiFite is a wireless network auditing tool designed to automate various attacks against Wi-Fi networks. 
+- It is specifically focused on WEP, WPA, and WPS networks. WiFite simplifies the process of capturing and cracking WEP and WPA keys by automating several steps in the process.
+![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/b94039e5-f19c-44a8-a568-12086ef7ce01)
