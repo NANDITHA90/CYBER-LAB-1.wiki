@@ -401,4 +401,4 @@
 - PowerShell Empire is a post-exploitation framework that allows penetration testers to conduct powerful and flexible post-exploitation activities on Windows systems. 
 - It provides a wide range of modules and functionality to maintain control over compromised systems. 
 - PowerShell Empire is designed to be used in ethical hacking and penetration testing scenarios to assess and strengthen the security of systems.
-![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/4b6df74b-0850-4b29-92e0-77a6adceece3)
+- ![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/4b6df74b-0850-4b29-92e0-77a6adceece3)
